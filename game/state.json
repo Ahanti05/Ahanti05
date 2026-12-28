@@ -1,11 +1,21 @@
 {
   "held": [
-    "internet"
+    "internet",
+    "web"
   ],
-  "patched": [],
-  "turn": 0,
+  "patched": [
+    "build"
+  ],
+  "turn": 1,
   "wins": 0,
   "losses": 0,
-  "players": {},
-  "log": []
+  "players": {
+    "Ahanti05": 1
+  },
+  "log": [
+    [
+      "Ahanti05",
+      "patched Build server; the attacker took Website"
+    ]
+  ]
 }

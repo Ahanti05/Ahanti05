@@ -9,11 +9,15 @@ I'm a final-year Computer Science student in India. I build AI and full-stack pr
 An attacker is moving through this network, and every visitor shares the same game. Patch one server, then the attacker moves. Cut off every route before they reach the database.
 
 <!-- game:start -->
-![Network map: the attacker holds Internet](game/board-0.svg)
+![Network map: the attacker holds Internet, Website](game/board-1.svg)
 
-**Your move. Patch one server:** [Website](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+web&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [VPN](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+vpn&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [Mail](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+mail&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [Laptop](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+laptop&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [App server](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+app&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [Build server](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+build&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [File server](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+files&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.)
+**Your move. Patch one server:** [VPN](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+vpn&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [Mail](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+mail&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [Laptop](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+laptop&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [App server](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+app&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.) · [File server](https://github.com/Ahanti05/Ahanti05/issues/new?title=patch%3A+files&body=Press+Create+to+make+your+move.+The+map+updates+in+about+a+minute.)
 
-Database saved **0** · Database lost **0** · Players **0**
+Database saved **0** · Database lost **0** · Players **1**
+
+**Latest moves**
+
+- [Ahanti05](https://github.com/Ahanti05) patched Build server; the attacker took Website
 <!-- game:end -->
 
 **How to play:** choose a server above, then press **Create** on the issue that opens. The map updates in about a minute.
