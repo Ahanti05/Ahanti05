@@ -28,7 +28,7 @@ Hint: patching every entry point is slow. Look for the servers that all routes p
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [VulnPrio AI](https://github.com/Ahanti05/vulnprio-ai) | Ranks security bugs by real risk. Scored 0.841 ROC-AUC on 18,544 unseen CVEs, against 0.719 for CVSS alone | Python, scikit-learn, NetworkX, FastAPI |
+| [VulnPrio AI](https://github.com/Ahanti05/vulnprio-ai) ([try it](https://vulnprio-dashboard.onrender.com)) | Ranks security bugs by real risk. Scored 0.841 ROC-AUC on 18,544 unseen CVEs, against 0.719 for CVSS alone | Python, scikit-learn, NetworkX, FastAPI |
 | [Resume Matcher](https://github.com/Ahanti05/resume-matcher) ([try it](https://resume-matcher-beta-six.vercel.app)) | Compares a resume with a job description and explains the score | React, FastAPI, sentence-transformers |
 | [FindIt](https://github.com/Ahanti05/FindIt) | Matches photos of lost and found items on campus. Built in a team of three | React, Node.js, MongoDB, YOLOv8, CLIP |
 | [Crowd Danger Prediction](https://github.com/Ahanti05/Crowd-Danger-Prediction-System) | Counts and tracks people in drone video and warns about dangerous crowding | Python, YOLOv8, OpenCV |
