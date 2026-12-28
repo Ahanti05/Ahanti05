@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Network map showing the attacker's progress towards the database</title>
+<style>.route{stroke-dasharray:7 7;animation:flow .8s linear infinite}@keyframes flow{to{stroke-dashoffset:-14}}.pulse{animation:pulse 1.6s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(1.35)}}@media (prefers-reduced-motion:reduce){.route,.pulse{animation:none}}</style>
+<rect width="840" height="400" rx="14" fill="#101b2b"/>
+<line x1="75" y1="200" x2="245" y2="80" class="route" stroke="#ff7a6b" stroke-width="3"/>
+<line x1="75" y1="200" x2="245" y2="200" class="route" stroke="#ff7a6b" stroke-width="3"/>
+<line x1="75" y1="200" x2="245" y2="320" class="route" stroke="#ff7a6b" stroke-width="3"/>
+<line x1="245" y1="80" x2="575" y2="80" stroke="#607791" stroke-width="2"/>
+<line x1="245" y1="80" x2="575" y2="200" stroke="#607791" stroke-width="2"/>
+<line x1="245" y1="200" x2="575" y2="200" stroke="#607791" stroke-width="2"/>
+<line x1="245" y1="200" x2="410" y2="290" stroke="#607791" stroke-width="2"/>
+<line x1="245" y1="320" x2="410" y2="290" stroke="#607791" stroke-width="2"/>
+<line x1="410" y1="290" x2="575" y2="200" stroke="#607791" stroke-width="2"/>
+<line x1="410" y1="290" x2="575" y2="320" stroke="#607791" stroke-width="2"/>
+<line x1="575" y1="80" x2="755" y2="200" stroke="#607791" stroke-width="2"/>
+<line x1="575" y1="200" x2="755" y2="200" stroke="#607791" stroke-width="2"/>
+<line x1="575" y1="320" x2="755" y2="200" stroke="#607791" stroke-width="2"/>
+<rect class="pulse" x="17" y="173" width="116" height="54" rx="9" fill="none" stroke="#ff7a6b" stroke-width="3"/>
+<rect x="17" y="173" width="116" height="54" rx="9" fill="#4a1d22" stroke="#ff7a6b" stroke-width="2"/>
+<text x="75" y="198" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">Internet</text>
+<text x="75" y="216" text-anchor="middle" fill="#ff7a6b" font-size="13">attacker</text>
+<rect x="187" y="53" width="116" height="54" rx="9" fill="#1b2a3f" stroke="#8aa4c2" stroke-width="2"/>
+<text x="245" y="78" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">Website</text>
+<text x="245" y="96" text-anchor="middle" fill="#8aa4c2" font-size="13">at risk</text>
+<rect x="187" y="173" width="116" height="54" rx="9" fill="#1b2a3f" stroke="#8aa4c2" stroke-width="2"/>
+<text x="245" y="198" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">VPN</text>
+<text x="245" y="216" text-anchor="middle" fill="#8aa4c2" font-size="13">at risk</text>
+<rect x="187" y="293" width="116" height="54" rx="9" fill="#1b2a3f" stroke="#8aa4c2" stroke-width="2"/>
+<text x="245" y="318" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">Mail</text>
+<text x="245" y="336" text-anchor="middle" fill="#8aa4c2" font-size="13">at risk</text>
+<rect x="352" y="263" width="116" height="54" rx="9" fill="#1b2a3f" stroke="#8aa4c2" stroke-width="2"/>
+<text x="410" y="288" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">Laptop</text>
+<text x="410" y="306" text-anchor="middle" fill="#8aa4c2" font-size="13">at risk</text>
+<rect x="517" y="53" width="116" height="54" rx="9" fill="#1b2a3f" stroke="#8aa4c2" stroke-width="2"/>
+<text x="575" y="78" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">App server</text>
+<text x="575" y="96" text-anchor="middle" fill="#8aa4c2" font-size="13">at risk</text>
+<rect x="517" y="173" width="116" height="54" rx="9" fill="#1b2a3f" stroke="#8aa4c2" stroke-width="2"/>
+<text x="575" y="198" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">Build server</text>
+<text x="575" y="216" text-anchor="middle" fill="#8aa4c2" font-size="13">at risk</text>
+<rect x="517" y="293" width="116" height="54" rx="9" fill="#1b2a3f" stroke="#8aa4c2" stroke-width="2"/>
+<text x="575" y="318" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">File server</text>
+<text x="575" y="336" text-anchor="middle" fill="#8aa4c2" font-size="13">at risk</text>
+<rect x="697" y="173" width="116" height="54" rx="9" fill="#40340f" stroke="#ffd166" stroke-width="2"/>
+<text x="755" y="198" text-anchor="middle" fill="#fff" font-size="16" font-weight="600">Database</text>
+<text x="755" y="216" text-anchor="middle" fill="#ffd166" font-size="13">protect this</text>
+</svg>
