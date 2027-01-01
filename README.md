@@ -22,13 +22,15 @@ Database saved **0** · Database lost **0** · Players **1**
 
 **How to play:** choose a server above, then press **Create** on the issue that opens. The map updates in about a minute.
 
-Hint: patching every entry point is slow. Look for the servers that all routes pass through. My project [VulnPrio AI](https://github.com/Ahanti05/vulnprio-ai) uses the same idea to decide which security bugs to fix first.
+Hint: patching every entry point is slow. Look for the servers that all routes pass through. Our team project [VulnPrio AI](https://github.com/Ahanti05/vulnprio-ai) uses the same idea to decide which security bugs to fix first.
 
 ## Projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [VulnPrio AI](https://github.com/Ahanti05/vulnprio-ai) ([try it](https://vulnprio-dashboard.onrender.com)) | Ranks security bugs by real risk. Scored 0.841 ROC-AUC on 18,544 unseen CVEs, against 0.719 for CVSS alone | Python, scikit-learn, NetworkX, FastAPI |
+| [RepoCity](https://github.com/Ahanti05/repocity) ([try it](https://repocity-m0bj.onrender.com)) | Shows any GitHub repository as a 3D city | React, Three.js, Express, MongoDB |
+| [MiniGit](https://github.com/Ahanti05/minigit) ([try it](https://ahanti05.github.io/minigit/)) | Version control written from scratch, with branches and merges | Python |
+| [VulnPrio AI](https://github.com/Ahanti05/vulnprio-ai) ([try it](https://vulnprio-dashboard.onrender.com)) | Ranks security bugs by real risk. Scored 0.841 ROC-AUC on 18,544 unseen CVEs, against 0.719 for CVSS alone. Built in a team of four | Python, scikit-learn, NetworkX, FastAPI |
 | [Resume Matcher](https://github.com/Ahanti05/resume-matcher) ([try it](https://resume-matcher-beta-six.vercel.app)) | Compares a resume with a job description and explains the score | React, FastAPI, sentence-transformers |
 | [FindIt](https://github.com/Ahanti05/FindIt) | Matches photos of lost and found items on campus. Built in a team of three | React, Node.js, MongoDB, YOLOv8, CLIP |
 | [Crowd Danger Prediction](https://github.com/Ahanti05/Crowd-Danger-Prediction-System) | Counts and tracks people in drone video and warns about dangerous crowding | Python, YOLOv8, OpenCV |
